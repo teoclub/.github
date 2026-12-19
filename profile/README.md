@@ -1,1 +1,1 @@
-![teoclub banner](https://github.com/moocss/moocss/blob/master/images/header.png)
+![TEO Club AI agent ecosystem banner](./header-teoclub.png)
